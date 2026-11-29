@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eventos · LeeCerca</title>
+<meta name="description" content="LeeCerca: catálogo, reservas y eventos de una biblioteca comunitaria de barrio (proyecto académico con datos de ejemplo).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body data-page="eventos">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="LeeCerca, ir al inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#0B6E4F"/><path d="M20 12c-3-2-7-2.6-11-2v17c4-.6 8 0 11 2 3-2 7-2.6 11-2V10c-4-.6-8 0-11 2z" fill="#fff"/><path d="M20 12v17" stroke="#0B6E4F" stroke-width="1.6"/></svg><span>LeeCerca</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+<nav id="menu" aria-label="Principal"><a href="index.html">Inicio</a><a href="catalogo.html">Catálogo</a><a href="eventos.html" aria-current="page">Eventos</a><a href="contacto.html">Contacto</a><a class="reserva" href="confirmacion.html">Mi reserva</a></nav>
+</div></header>
+<main id="main"><nav class="wrap crumbs" aria-label="Migas de pan"><a href="index.html">Inicio</a> / <span>Eventos</span></nav>
+<div class="wrap" style="padding-bottom:3rem"><h1 style="font-size:2.4rem">Eventos y talleres</h1><p class="lead">Actividades gratuitas para vecinos de todas las edades.</p>
+<div id="filters" class="toolbar" role="group" aria-label="Filtrar eventos">
+<button class="btn" type="button" data-f="Todos" aria-pressed="true">Todos</button><button class="btn ghost" type="button" data-f="Talleres" aria-pressed="false">Talleres</button><button class="btn ghost" type="button" data-f="Clubes de lectura" aria-pressed="false">Clubes de lectura</button><button class="btn ghost" type="button" data-f="Infantil" aria-pressed="false">Infantil</button></div>
+<ul id="events" class="events" aria-live="polite"></ul></div></main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div><h2>LeeCerca</h2><p>Biblioteca comunitaria de barrio. Préstamo gratuito para vecinos.</p></div>
+<div><h2>Horarios</h2><p>Mar a vie: 9:00 a. m. – 6:00 p. m.</p><p>Sábado: 9:00 a. m. – 2:00 p. m.</p><p>Dom y lun: cerrado</p></div>
+<div><h2>Contacto</h2><p>Calle 12 #5-30 (ejemplo)</p><p>321 000 0000</p><p>hola@leecerca.example</p></div>
+<div><h2>Enlaces</h2><p><a href="catalogo.html">Catálogo</a></p><p><a href="eventos.html">Eventos</a></p><p><a href="reglamento.html">Reglamento de préstamo</a></p><p><a href="como-se-hizo.html">Cómo se hizo este sitio</a></p></div>
+</div><p class="legal">© 2026 LeeCerca · Proyecto académico de la asignatura Electiva I (Corporación Universitaria Iberoamericana). Biblioteca ficticia: direcciones, teléfonos y correos son de ejemplo.</p></div></footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>

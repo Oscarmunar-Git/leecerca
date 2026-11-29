@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catálogo · LeeCerca</title>
+<meta name="description" content="LeeCerca: catálogo, reservas y eventos de una biblioteca comunitaria de barrio (proyecto académico con datos de ejemplo).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body data-page="catalogo">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="LeeCerca, ir al inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#0B6E4F"/><path d="M20 12c-3-2-7-2.6-11-2v17c4-.6 8 0 11 2 3-2 7-2.6 11-2V10c-4-.6-8 0-11 2z" fill="#fff"/><path d="M20 12v17" stroke="#0B6E4F" stroke-width="1.6"/></svg><span>LeeCerca</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+<nav id="menu" aria-label="Principal"><a href="index.html">Inicio</a><a href="catalogo.html" aria-current="page">Catálogo</a><a href="eventos.html">Eventos</a><a href="contacto.html">Contacto</a><a class="reserva" href="confirmacion.html">Mi reserva</a></nav>
+</div></header>
+<main id="main"><nav class="wrap crumbs" aria-label="Migas de pan"><a href="index.html">Inicio</a> / <span>Catálogo</span></nav>
+<div class="wrap"><h1 style="font-size:2.4rem">Catálogo</h1>
+<div class="layout"><aside class="filters" aria-label="Filtros">
+<h2 style="font-size:1.2rem">Filtrar</h2>
+<fieldset><legend>Categoría</legend>
+<label><input type="checkbox" name="cat" value="Novela"> Novela</label><label><input type="checkbox" name="cat" value="Cuento"> Cuento</label><label><input type="checkbox" name="cat" value="Infantil"> Infantil</label><label><input type="checkbox" name="cat" value="Ciencia"> Ciencia</label><label><input type="checkbox" name="cat" value="Poesía"> Poesía</label></fieldset>
+<fieldset><legend>Disponibilidad</legend><label><input id="only" type="checkbox"> Solo disponibles</label></fieldset>
+<fieldset><legend>Idioma</legend><label><input type="checkbox" name="lang" value="Español"> Español</label><label><input type="checkbox" name="lang" value="Inglés"> Inglés</label></fieldset></aside>
+<div><form id="search-form" class="toolbar" role="search"><label for="q" style="position:absolute;left:-999px">Busca por título o autor</label><input id="q" type="search" placeholder="Busca por título o autor"><button class="btn" type="submit">Buscar</button>
+<label for="order" style="position:absolute;left:-999px">Ordenar</label><select id="order"><option value="recientes">Ordenar: más recientes</option><option value="titulo">Ordenar: título (A–Z)</option></select></form>
+<p id="count" class="muted" aria-live="polite"></p><div id="grid" class="cards"></div><div id="pager" class="pager" aria-label="Paginación"></div></div></div></div></main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div><h2>LeeCerca</h2><p>Biblioteca comunitaria de barrio. Préstamo gratuito para vecinos.</p></div>
+<div><h2>Horarios</h2><p>Mar a vie: 9:00 a. m. – 6:00 p. m.</p><p>Sábado: 9:00 a. m. – 2:00 p. m.</p><p>Dom y lun: cerrado</p></div>
+<div><h2>Contacto</h2><p>Calle 12 #5-30 (ejemplo)</p><p>321 000 0000</p><p>hola@leecerca.example</p></div>
+<div><h2>Enlaces</h2><p><a href="catalogo.html">Catálogo</a></p><p><a href="eventos.html">Eventos</a></p><p><a href="reglamento.html">Reglamento de préstamo</a></p><p><a href="como-se-hizo.html">Cómo se hizo este sitio</a></p></div>
+</div><p class="legal">© 2026 LeeCerca · Proyecto académico de la asignatura Electiva I (Corporación Universitaria Iberoamericana). Biblioteca ficticia: direcciones, teléfonos y correos son de ejemplo.</p></div></footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contacto y horarios · LeeCerca</title>
+<meta name="description" content="LeeCerca: catálogo, reservas y eventos de una biblioteca comunitaria de barrio (proyecto académico con datos de ejemplo).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body data-page="contacto">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="LeeCerca, ir al inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#0B6E4F"/><path d="M20 12c-3-2-7-2.6-11-2v17c4-.6 8 0 11 2 3-2 7-2.6 11-2V10c-4-.6-8 0-11 2z" fill="#fff"/><path d="M20 12v17" stroke="#0B6E4F" stroke-width="1.6"/></svg><span>LeeCerca</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+<nav id="menu" aria-label="Principal"><a href="index.html">Inicio</a><a href="catalogo.html">Catálogo</a><a href="eventos.html">Eventos</a><a href="contacto.html" aria-current="page">Contacto</a><a class="reserva" href="confirmacion.html">Mi reserva</a></nav>
+</div></header>
+<main id="main"><nav class="wrap crumbs" aria-label="Migas de pan"><a href="index.html">Inicio</a> / <span>Contacto</span></nav>
+<div class="wrap" style="padding-bottom:3rem"><h1 style="font-size:2.4rem">Contacto y horarios</h1><p class="lead">Escríbenos o visítanos.</p>
+<div class="two" style="grid-template-columns:1fr 1fr"><div><div class="panel"><h2 style="font-size:1.3rem">Datos</h2>
+<p><strong>Dirección:</strong> Calle 12 #5-30 (ejemplo)</p><p><strong>Teléfono:</strong> 321 000 0000</p><p><strong>Correo:</strong> hola@leecerca.example</p>
+<h2 style="font-size:1.3rem;margin-top:1.4rem">Horarios de atención</h2>
+<table class="t"><tbody><tr><th scope="row">Martes a viernes</th><td>9:00 a. m. – 6:00 p. m.</td></tr><tr><th scope="row">Sábado</th><td>9:00 a. m. – 2:00 p. m.</td></tr><tr><th scope="row">Domingo y lunes</th><td>Cerrado</td></tr></tbody></table></div></div>
+<div class="panel"><h2 style="font-size:1.3rem">Envíanos un mensaje</h2>
+<form id="contact-form" novalidate>
+<div class="field"><label for="cnombre">Nombre</label><input id="cnombre" type="text" autocomplete="name"><p id="e-cnombre" class="error" role="alert"></p></div>
+<div class="field"><label for="ccorreo">Correo electrónico</label><input id="ccorreo" type="email" autocomplete="email" placeholder="nombre@correo.com"><p id="e-ccorreo" class="error" role="alert"></p></div>
+<div class="field"><label for="asunto">Asunto</label><select id="asunto"><option value="">Elige una opción</option><option>Consulta sobre un libro</option><option>Mi reserva</option><option>Eventos y talleres</option><option>Otro tema</option></select><p id="e-asunto" class="error" role="alert"></p></div>
+<div class="field"><label for="mensaje">Mensaje</label><textarea id="mensaje" placeholder="Escribe aquí tu mensaje"></textarea><p id="e-mensaje" class="error" role="alert"></p></div>
+<button class="btn" type="submit">Enviar mensaje</button><p class="hint" style="margin-top:1rem">Proyecto académico: este formulario no envía el mensaje a ninguna persona.</p></form>
+<div id="sent" tabindex="-1" hidden><h2 style="font-size:1.3rem">¡Gracias!</h2><p>Tu mensaje quedó registrado como ejemplo. En una biblioteca real, el equipo te respondería al correo que escribiste.</p><a class="btn ghost" href="index.html">Volver al inicio</a></div></div></div></div></main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div><h2>LeeCerca</h2><p>Biblioteca comunitaria de barrio. Préstamo gratuito para vecinos.</p></div>
+<div><h2>Horarios</h2><p>Mar a vie: 9:00 a. m. – 6:00 p. m.</p><p>Sábado: 9:00 a. m. – 2:00 p. m.</p><p>Dom y lun: cerrado</p></div>
+<div><h2>Contacto</h2><p>Calle 12 #5-30 (ejemplo)</p><p>321 000 0000</p><p>hola@leecerca.example</p></div>
+<div><h2>Enlaces</h2><p><a href="catalogo.html">Catálogo</a></p><p><a href="eventos.html">Eventos</a></p><p><a href="reglamento.html">Reglamento de préstamo</a></p><p><a href="como-se-hizo.html">Cómo se hizo este sitio</a></p></div>
+</div><p class="legal">© 2026 LeeCerca · Proyecto académico de la asignatura Electiva I (Corporación Universitaria Iberoamericana). Biblioteca ficticia: direcciones, teléfonos y correos son de ejemplo.</p></div></footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>

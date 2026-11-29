@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LeeCerca · Biblioteca comunitaria de barrio</title>
+<meta name="description" content="LeeCerca: catálogo, reservas y eventos de una biblioteca comunitaria de barrio (proyecto académico con datos de ejemplo).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body data-page="inicio">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="LeeCerca, ir al inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#0B6E4F"/><path d="M20 12c-3-2-7-2.6-11-2v17c4-.6 8 0 11 2 3-2 7-2.6 11-2V10c-4-.6-8 0-11 2z" fill="#fff"/><path d="M20 12v17" stroke="#0B6E4F" stroke-width="1.6"/></svg><span>LeeCerca</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+<nav id="menu" aria-label="Principal"><a href="index.html" aria-current="page">Inicio</a><a href="catalogo.html">Catálogo</a><a href="eventos.html">Eventos</a><a href="contacto.html">Contacto</a><a class="reserva" href="confirmacion.html">Mi reserva</a></nav>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><div>
+<p class="eyebrow">BIBLIOTECA COMUNITARIA</p>
+<h1>Un libro a pocos pasos de tu casa</h1>
+<p class="lead">Reserva en línea y recoge tu libro en el barrio. Sin costo para los vecinos.</p>
+<form id="home-search" role="search"><label for="q" class="sr" style="position:absolute;left:-999px">Busca por título o autor</label>
+<input id="q" type="search" placeholder="Busca por título o autor" autocomplete="off"><button class="btn" type="submit">Buscar</button></form>
+<a href="catalogo.html">Ver catálogo completo →</a></div>
+<div class="hero-art" aria-hidden="true">
+<span style="height:120px;background:#0B6E4F"></span><span style="height:170px;background:#7aa89a"></span><span style="height:140px;background:#52606D"></span><span style="height:190px;background:#b88a4a"></span>
+<span style="height:150px;background:#8A2D24"></span><span style="height:110px;background:#0B6E4F"></span><span style="height:180px;background:#3e4c59"></span><span style="height:130px;background:#7aa89a"></span></div></div></section>
+<section class="block"><div class="wrap"><div class="row-head"><h2>Libros destacados</h2><a href="catalogo.html">Ver todo →</a></div><div id="featured" class="cards"></div></div></section>
+<section class="block" style="background:#fff"><div class="wrap"><h2>Cómo funciona</h2><ol class="steps">
+<li><h3>Busca</h3><p>Encuentra tu libro en el catálogo por título, autor o categoría.</p></li>
+<li><h3>Reserva</h3><p>Completa un formulario corto con tus datos y la fecha de recogida.</p></li>
+<li><h3>Recoge</h3><p>Pasa por la biblioteca con tu documento y llévate el libro por 15 días.</p></li></ol></div></section>
+<section class="block"><div class="wrap"><div class="row-head"><h2>Próximos eventos</h2><a href="eventos.html">Ver todos los eventos →</a></div><ul id="next-events" class="events"></ul></div></section></main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div><h2>LeeCerca</h2><p>Biblioteca comunitaria de barrio. Préstamo gratuito para vecinos.</p></div>
+<div><h2>Horarios</h2><p>Mar a vie: 9:00 a. m. – 6:00 p. m.</p><p>Sábado: 9:00 a. m. – 2:00 p. m.</p><p>Dom y lun: cerrado</p></div>
+<div><h2>Contacto</h2><p>Calle 12 #5-30 (ejemplo)</p><p>321 000 0000</p><p>hola@leecerca.example</p></div>
+<div><h2>Enlaces</h2><p><a href="catalogo.html">Catálogo</a></p><p><a href="eventos.html">Eventos</a></p><p><a href="reglamento.html">Reglamento de préstamo</a></p><p><a href="como-se-hizo.html">Cómo se hizo este sitio</a></p></div>
+</div><p class="legal">© 2026 LeeCerca · Proyecto académico de la asignatura Electiva I (Corporación Universitaria Iberoamericana). Biblioteca ficticia: direcciones, teléfonos y correos son de ejemplo.</p></div></footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cómo se hizo este sitio · LeeCerca</title>
+<meta name="description" content="LeeCerca: catálogo, reservas y eventos de una biblioteca comunitaria de barrio (proyecto académico con datos de ejemplo).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body data-page="como">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="LeeCerca, ir al inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#0B6E4F"/><path d="M20 12c-3-2-7-2.6-11-2v17c4-.6 8 0 11 2 3-2 7-2.6 11-2V10c-4-.6-8 0-11 2z" fill="#fff"/><path d="M20 12v17" stroke="#0B6E4F" stroke-width="1.6"/></svg><span>LeeCerca</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+<nav id="menu" aria-label="Principal"><a href="index.html">Inicio</a><a href="catalogo.html">Catálogo</a><a href="eventos.html">Eventos</a><a href="contacto.html">Contacto</a><a class="reserva" href="confirmacion.html">Mi reserva</a></nav>
+</div></header>
+<main id="main"><nav class="wrap crumbs" aria-label="Migas de pan"><a href="index.html">Inicio</a> / <span>Cómo se hizo este sitio</span></nav>
+<div class="wrap prose" style="padding-bottom:3rem"><h1 style="font-size:2.4rem">Cómo se hizo este sitio</h1>
+<p class="lead">LeeCerca es el resultado de programar el prototipo que el grupo diseñó en la Actividad 2 de Electiva I.</p>
+<h2>Video de la demostración</h2><div id="video-slot" class="video"></div>
+<h2 style="margin-top:2rem">De la maqueta al código</h2>
+<p>En la Actividad 2 se definió el objetivo del sitio, el mapa de páginas, la paleta de colores, la tipografía (Inter) y ocho pantallas en Figma. En esta actividad se llevó ese diseño a código con HTML5, CSS3 y JavaScript sin librerías externas, para que el sitio cargue rápido y pueda alojarse gratis como sitio estático.</p>
+<h2>Las páginas</h2>
+<table class="t"><thead><tr><th>Archivo</th><th>Qué hace</th></tr></thead><tbody>
+<tr><td>index.html</td><td>Inicio con buscador, libros destacados, pasos para reservar y próximos eventos.</td></tr>
+<tr><td>catalogo.html</td><td>Catálogo con búsqueda, filtros por categoría, disponibilidad e idioma, orden y paginación.</td></tr>
+<tr><td>libro.html</td><td>Ficha de cada libro con sinopsis, estado y libros sugeridos.</td></tr>
+<tr><td>reservar.html</td><td>Formulario de reserva con validación de datos y fecha de recogida.</td></tr>
+<tr><td>confirmacion.html</td><td>Código y datos de la reserva («Mi reserva»).</td></tr>
+<tr><td>eventos.html</td><td>Lista de eventos con filtros por tipo.</td></tr>
+<tr><td>contacto.html</td><td>Dirección, horarios y formulario de mensaje.</td></tr>
+<tr><td>style.css, app.js, data.js</td><td>Estilos, comportamiento y datos de ejemplo (libros y eventos).</td></tr></tbody></table>
+<h2 style="margin-top:2rem">Decisiones de diseño</h2>
+<ul><li><strong>Contraste.</strong> Los pares de color de texto y fondo cumplen la relación mínima de 4,5 a 1 de las pautas de accesibilidad WCAG.</li>
+<li><strong>Estado sin depender del color.</strong> «Disponible» y «Prestado» llevan una palabra además del color.</li>
+<li><strong>Teclado y lectores de pantalla.</strong> Todos los campos tienen etiqueta, hay un enlace para saltar al contenido y los errores se anuncian junto al campo.</li>
+<li><strong>Celular primero.</strong> El diseño se adapta a pantallas pequeñas, con menú desplegable y tarjetas en cuadrícula flexible.</li></ul>
+<h2>Datos de ejemplo</h2>
+<p>LeeCerca es una biblioteca ficticia. Los libros son obras conocidas y sus sinopsis son resúmenes breves escritos para este proyecto. Las direcciones, teléfonos y correos son de ejemplo, y las reservas se guardan solo en el navegador de quien las hace.</p>
+<h2>Equipo</h2><p>Jina Alejandra Cano Cepeda, Luz Milena Garzón Orjuela, Oscar Iván Munar Cortés y Ana María Ordoñez Muñoz. Facultad de Ingeniería, Corporación Universitaria Iberoamericana. Docente: Diana Marcela Toquica Rodríguez.</p>
+<p class="muted">Declaración de uso de inteligencia artificial: parte del código y de los textos se redactó con apoyo de Claude (Anthropic); el equipo revisa y asume el resultado.</p></div></main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div><h2>LeeCerca</h2><p>Biblioteca comunitaria de barrio. Préstamo gratuito para vecinos.</p></div>
+<div><h2>Horarios</h2><p>Mar a vie: 9:00 a. m. – 6:00 p. m.</p><p>Sábado: 9:00 a. m. – 2:00 p. m.</p><p>Dom y lun: cerrado</p></div>
+<div><h2>Contacto</h2><p>Calle 12 #5-30 (ejemplo)</p><p>321 000 0000</p><p>hola@leecerca.example</p></div>
+<div><h2>Enlaces</h2><p><a href="catalogo.html">Catálogo</a></p><p><a href="eventos.html">Eventos</a></p><p><a href="reglamento.html">Reglamento de préstamo</a></p><p><a href="como-se-hizo.html">Cómo se hizo este sitio</a></p></div>
+</div><p class="legal">© 2026 LeeCerca · Proyecto académico de la asignatura Electiva I (Corporación Universitaria Iberoamericana). Biblioteca ficticia: direcciones, teléfonos y correos son de ejemplo.</p></div></footer>
+<script src="data.js"></script><script src="video-config.js"></script><script src="app.js"></script>
+</body></html>
