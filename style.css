@@ -69,6 +69,7 @@ legend{font-weight:800;padding:0}
 .facts{display:grid;grid-template-columns:auto 1fr;gap:.3rem 1rem;margin:1rem 0}.facts dt{font-weight:700}.facts dd{margin:0}
 .actions{display:flex;gap:.8rem;flex-wrap:wrap}
 .two{display:grid;grid-template-columns:1fr 340px;gap:2rem;padding:1rem 0 3rem}
+.two>*{min-width:0}.two.even{grid-template-columns:1fr 1fr}
 .panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.4rem}
 .field{margin-bottom:1.1rem}.field label{display:block;font-weight:700;margin-bottom:.3rem}.hint{font-size:.92rem;color:var(--ink2);margin:.2rem 0 0}
 .error{color:var(--bad);font-weight:600;font-size:.95rem;margin:.25rem 0 0;min-height:1.2em}
@@ -95,3 +96,23 @@ footer.site .legal{border-top:1px solid #3e4c59;margin-top:1.5rem;padding-top:1r
  .cover.big{max-width:220px}
 }
 @media(max-width:480px){body{font-size:16px}footer.site .cols{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.cards .cover{max-height:150px}}
+
+/* --- Sprint 2: accesibilidad --- */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.a11y-bar{background:#1F2933;color:#fff;font-size:.95rem}
+.a11y-in{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;padding:.4rem 0}
+.a11y-lab{font-weight:600;margin-right:.25rem}
+.a11y-b{font:inherit;font-weight:700;background:#fff;color:#1F2933;border:2px solid #fff;border-radius:8px;padding:.25rem .8rem;min-height:36px;min-width:44px;cursor:pointer}
+.a11y-b:disabled{opacity:.55;cursor:not-allowed}
+.a11y-b[aria-pressed=true]{background:#FFE08A;border-color:#FFE08A}
+.a11y-b:focus-visible{outline:3px solid #FFE08A;outline-offset:2px}
+html[data-text="1"] body{font-size:20px}
+html[data-text="2"] body{font-size:23px}
+html[data-contrast=alto]{--ink:#000;--ink2:#1a1a1a;--green:#00573a;--green-d:#003d29;--mint:#fff;--cream:#fff;--ok:#fff;--bad-bg:#fff;--bad:#6b0000;--line:#000}
+html[data-contrast=alto] a{text-decoration:underline}
+html[data-contrast=alto] .cover{background:#1F2933!important}
+.t{max-width:100%}.t th,.t td{overflow-wrap:anywhere}
+html[data-contrast=alto] .card,html[data-contrast=alto] .panel,html[data-contrast=alto] .event{border:2px solid #000}
+@media(max-width:860px){.two.even{grid-template-columns:1fr}}
+@media(max-width:480px){html[data-text="1"] body{font-size:19px}html[data-text="2"] body{font-size:21px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}

@@ -11,7 +11,7 @@ function tag(b){var ok=b.avail>0;return el("span",{class:"tag "+(ok?"ok":"no")},
 function cover(b,big){return el("div",{class:"cover"+(big?" big":""),style:"background:hsl("+b.hue+",35%,32%)","aria-hidden":"true"},[el("span",{text:b.title})])}
 function card(b){var a=el("a",{class:"card",href:"libro.html?id="+encodeURIComponent(b.id)},[cover(b),el("h3",{text:b.title}),el("p",{class:"muted",text:b.author}),tag(b)]);return a}
 function fmtDate(iso){var p=iso.split("-"),d=new Date(+p[0],+p[1]-1,+p[2]);return d.toLocaleDateString("es-CO",{weekday:"long",day:"numeric",month:"long"})}
-function eventItem(e,full){var li=el("li",{class:"event"},[el("div",{class:"date","aria-hidden":"true"},[el("strong",{text:e.day}),el("span",{text:e.mon})]),el("div",{class:"ev-body"},[el("h3",{text:e.title}),el("p",{class:"muted",text:e.when+" · "+e.place+" · "+e.seats+" cupos"}),full?el("p",{text:e.info}):null,full?el("span",{class:"chip",text:e.type}):null])]);return li}
+function eventItem(e,full){var li=el("li",{class:"event"},[el("div",{class:"date","aria-hidden":"true"},[el("strong",{text:e.day}),el("span",{text:e.mon})]),el("div",{class:"ev-body"},[el(full?"h2":"h3",{text:e.title,class:"ev-title"}),el("p",{class:"muted",text:e.when+" · "+e.place+" · "+e.seats+" cupos"}),full?el("p",{text:e.info}):null,full?el("span",{class:"chip",text:e.type}):null])]);return li}
 
 // ---- Menú móvil
 var tg=$(".nav-toggle");if(tg){tg.addEventListener("click",function(){var o=$("#menu").classList.toggle("open");tg.setAttribute("aria-expanded",o?"true":"false")})}
@@ -59,7 +59,7 @@ if(page==="catalogo"){
 // ---- Detalle
 if(page==="libro"){
   var b=byId(param("id"));var box=$("#detail");
-  if(!b){box.appendChild(el("p",{text:"No encontramos ese libro. "}));box.appendChild(el("a",{href:"catalogo.html",text:"Volver al catálogo"}))}
+  if(!b){box.appendChild(el("h1",{text:"No encontramos ese libro"}));box.appendChild(el("p",{text:"Puede que el enlace esté incompleto. "}));box.appendChild(el("a",{href:"catalogo.html",text:"Volver al catálogo"}))}
   else{
     document.title=b.title+" · LeeCerca";$("#crumb").textContent=b.title;
     box.appendChild(cover(b,true));
@@ -141,4 +141,31 @@ if(page==="como"){
   if(url){slot.innerHTML="";var fr=el("iframe",{src:url,title:"Video: cómo se construyó el sitio LeeCerca",allowfullscreen:"",loading:"lazy"});slot.appendChild(fr)}
   else{slot.appendChild(el("p",{class:"muted",text:"El video de la demostración se publicará en este espacio."}))}
 }
+
+// ---- Opciones de accesibilidad (tamaño de letra y alto contraste)
+(function(){
+  var KEY="leecerca-a11y",st={size:0,contrast:false},root=document.documentElement;
+  try{var sv=JSON.parse(localStorage.getItem(KEY)||"null");if(sv){st.size=Math.max(0,Math.min(2,sv.size|0));st.contrast=!!sv.contrast}}catch(e){}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+  function apply(){
+    if(st.size)root.setAttribute("data-text",String(st.size));else root.removeAttribute("data-text");
+    if(st.contrast)root.setAttribute("data-contrast","alto");else root.removeAttribute("data-contrast");
+    bm.disabled=st.size<=0;bp.disabled=st.size>=2;
+    bc.setAttribute("aria-pressed",st.contrast?"true":"false");
+    say.textContent="Tamaño de letra: "+["normal","grande","muy grande"][st.size]+". Alto contraste: "+(st.contrast?"activado":"desactivado")+".";
+  }
+  var bar=el("div",{class:"a11y-bar",role:"region","aria-label":"Opciones de accesibilidad"});
+  var inner=el("div",{class:"wrap a11y-in"});
+  var lab=el("span",{class:"a11y-lab",text:"Accesibilidad:"});
+  var bm=el("button",{type:"button",class:"a11y-b","aria-label":"A− reducir tamaño de letra"},["A−"]);
+  var bp=el("button",{type:"button",class:"a11y-b","aria-label":"A+ aumentar tamaño de letra"},["A+"]);
+  var bc=el("button",{type:"button",class:"a11y-b a11y-c","aria-pressed":"false"},["Alto contraste"]);
+  var say=el("span",{class:"sr-only","aria-live":"polite"});
+  bm.addEventListener("click",function(){if(st.size>0){st.size--;save();apply()}});
+  bp.addEventListener("click",function(){if(st.size<2){st.size++;save();apply()}});
+  bc.addEventListener("click",function(){st.contrast=!st.contrast;save();apply()});
+  [lab,bm,bp,bc,say].forEach(function(n){inner.appendChild(n)});bar.appendChild(inner);
+  var hd=document.querySelector("header.site");if(hd&&hd.parentNode)hd.parentNode.insertBefore(bar,hd);
+  apply();
+})();
 })();
